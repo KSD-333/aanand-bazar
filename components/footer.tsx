@@ -90,12 +90,12 @@ export function Footer() {
               <li className="flex items-start gap-3">
                 <MapPin className="h-4 w-4 text-primary mt-0.5 flex-shrink-0" />
                 <span className="text-background/70">
-                  123 Market Street, Dadar West, Mumbai - 400028
+                 Near Sangali Bank, Burli, Palus, Maharashtra, India - 416308
                 </span>
               </li>
               <li className="flex items-center gap-3">
                 <Phone className="h-4 w-4 text-primary flex-shrink-0" />
-                <span className="text-background/70">+91 98765 43210</span>
+                <span className="text-background/70">+91 1234567890</span>
               </li>
               <li className="flex items-center gap-3">
                 <Mail className="h-4 w-4 text-primary flex-shrink-0" />
